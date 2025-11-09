@@ -31,16 +31,17 @@ class GestionRedacteursPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Gestion des rédacteurs'),
+        backgroundColor: Colors.pink,
+        title: const Text('Gestion des rédacteurs',style: TextStyle(color: Colors.white),),
         leading: IconButton(
-          icon: const Icon(Icons.menu),
+          icon: const Icon(Icons.menu,color: Colors.white,),
           onPressed: () {
             // Action pour le menu
           },
         ),
         actions: [
           IconButton(
-            icon: const Icon(Icons.search),
+            icon: const Icon(Icons.search,color: Colors.white,),
             onPressed: () {
               // Action pour la recherche
             },

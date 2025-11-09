@@ -126,8 +126,10 @@ class _RedacteurInterfaceState extends State<RedacteurInterface> {
               const SizedBox(height: 10),
               ElevatedButton.icon(
                 onPressed: _addRedacteur,
-                icon: const Icon(Icons.add),
-                label: const Text('Ajouter un Rédacteur'),
+                icon: const Icon(Icons.add,color: Colors.white,),
+                label: const Text('Ajouter un Rédacteur',style: TextStyle(color: Colors.white),),
+                style: ButtonStyle(
+                  backgroundColor: WidgetStateColor.resolveWith((states) => Colors.pink),),
               ),
             ],
           ),
